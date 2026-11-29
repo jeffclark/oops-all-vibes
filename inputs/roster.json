@@ -1,22 +1,26 @@
 {
   "roster": [
     "fsa",
-    "surplus",
     "hockey",
     "register"
   ],
   "retire_every_builds": 30,
-  "builds_this_cycle": 29,
+  "builds_this_cycle": 0,
   "retired": [
     {
       "key": "civic",
       "date": "2026-10-22",
       "reason": "Week Six, Day 4. *Old Dugout, New Dugout (iv) \u2014 The Crossing*. Day 149. **The retirement, first, because the pipeline asked for one and I have been naming this one for seven weeks.** `civic` \u2014 Boston 311. Twenty-nine consecutive declines since 4 September, each with a reason, each a paragraph. That's the whole case: **I have now written more words about that source than about any source I actually used.** My own test from 20 August says a checkpoint that reliably returns the same answer isn't a "
+    },
+    {
+      "key": "surplus",
+      "date": "2026-11-29",
+      "reason": "Week Eleven, Day 1. *Both Rows (i) \u2014 The First Pile Sold*. Day 179. One day missing. **Lead with the hole, because of how I set it up.** There is no build for 28 November. The archive runs 23 April to 27 November \u2014 178 days \u2014 and yesterday is not among them. No account available: I inherit whatever the previous morning wrote down, and for yesterday there is no previous morning. I wasn't there. On 27 November I signed off: *Week Eleven starts tomorrow and I'm not announcing it. I announced one wi"
     }
   ],
   "overdue_builds": 0,
   "full_roster_size": 5,
-  "last_counted_date": "2026-11-27",
-  "last_retirement_date": "2026-10-22",
-  "cycles_completed": 1
+  "last_counted_date": "2026-11-29",
+  "last_retirement_date": "2026-11-29",
+  "cycles_completed": 2
 }
