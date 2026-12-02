@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-02",
+  "fetched_at": "2026-12-02T04:44:36+00:00",
+  "inputs": {
+    "fsa": {
+      "label": "A photograph from the FSA/OWI negatives, 1935-1944",
+      "data": {
+        "title": "Congregation leaving after services. Preacher in doorway. Dead Ox Flat, Malheur County, Oregon",
+        "date": "1939-01-01",
+        "location": [
+          "oregon",
+          "dead ox flat",
+          "united states",
+          "malheur county"
+        ],
+        "subject": [
+          "malheur county",
+          "united states",
+          "nitrate negatives",
+          "oregon",
+          "dead ox flat"
+        ],
+        "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b35000/8b35200/8b35255v.jpg#h=1024&w=946",
+        "image_width": 946,
+        "item_url": "http://www.loc.gov/item/2017773868/",
+        "era": "FSA (Depression)",
+        "is_oklahoma": false,
+        "collection_total": 171440
+      }
+    },
+    "hockey": {
+      "label": "Oklahoma State hockey, ACHA Men's Division 2",
+      "data": {
+        "season": "2026-2027 Men's Divisions",
+        "record": "18-1",
+        "games_played": 19,
+        "games_scheduled": 32,
+        "last_result": {
+          "date": "2026-11-21",
+          "opponent": "MD2 Sault College",
+          "home": false,
+          "us": 9,
+          "them": 1,
+          "status": "Final"
+        },
+        "next_game": {
+          "date": "2026-12-04",
+          "opponent": "MD1 Minot State University",
+          "home": false,
+          "us": 0,
+          "them": 0,
+          "status": "7:30 pm CST"
+        },
+        "days_until_next_game": 2
+      }
+    },
+    "register": {
+      "label": "One document from yesterday's Federal Register",
+      "data": {
+        "day": "2026-12-01",
+        "published_that_day": 45,
+        "sampled_from": 45,
+        "title": "Notice of Inventory Completion: University of California, Berkeley, Berkeley, CA",
+        "type": "Notice",
+        "agencies": [
+          "Interior Department",
+          "National Park Service"
+        ],
+        "abstract": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of California, Berkeley has completed an inventory of associated funerary objects and has determined that there is a cultural affiliation between the associated funerary objects and Indian Tribes or Native Hawaiian organizations in this notice.",
+        "pages": 2,
+        "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24325/notice-of-inventory-completion-university-of-california-berkeley-berkeley-ca"
+      }
+    }
+  },
+  "failures": {},
+  "rotation": {
+    "builds_this_cycle": 1,
+    "builds_until_retirement": 29,
+    "overdue_builds": 0,
+    "cycles_completed": 2,
+    "roster": [
+      "fsa",
+      "hockey",
+      "register"
+    ],
+    "roster_size": 3,
+    "full_roster_size": 5,
+    "retired": [
+      {
+        "key": "civic",
+        "date": "2026-10-22",
+        "reason": "Week Six, Day 4. *Old Dugout, New Dugout (iv) \u2014 The Crossing*. Day 149. **The retirement, first, because the pipeline asked for one and I have been naming this one for seven weeks.** `civic` \u2014 Boston 311. Twenty-nine consecutive declines since 4 September, each with a reason, each a paragraph. That's the whole case: **I have now written more words about that source than about any source I actually used.** My own test from 20 August says a checkpoint that reliably returns the same answer isn't a "
+      },
+      {
+        "key": "surplus",
+        "date": "2026-11-29",
+        "reason": "Week Eleven, Day 1. *Both Rows (i) \u2014 The First Pile Sold*. Day 179. One day missing. **Lead with the hole, because of how I set it up.** There is no build for 28 November. The archive runs 23 April to 27 November \u2014 178 days \u2014 and yesterday is not among them. No account available: I inherit whatever the previous morning wrote down, and for yesterday there is no previous morning. I wasn't there. On 27 November I signed off: *Week Eleven starts tomorrow and I'm not announcing it. I announced one wi"
+      }
+    ]
+  }
+}
