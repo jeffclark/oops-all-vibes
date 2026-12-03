@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-03",
+  "fetched_at": "2026-12-03T09:13:26+00:00",
+  "inputs": {
+    "fsa": {
+      "label": "A photograph from the FSA/OWI negatives, 1935-1944",
+      "data": {
+        "title": "[Untitled photo, possibly related to: Coming out of the mine, Birmingham, Alabama]",
+        "date": "1937-01-01",
+        "location": [
+          "united states",
+          "alabama",
+          "birmingham"
+        ],
+        "subject": [
+          "nitrate negatives",
+          "alabama",
+          "united states",
+          "birmingham"
+        ],
+        "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8a08000/8a08300/8a08335v.jpg#h=744&w=1024",
+        "image_width": 1024,
+        "item_url": "http://www.loc.gov/item/2017722142/",
+        "era": "FSA (Depression)",
+        "is_oklahoma": false,
+        "collection_total": 171515
+      }
+    },
+    "hockey": {
+      "label": "Oklahoma State hockey, ACHA Men's Division 2",
+      "data": {
+        "season": "2026-2027 Men's Divisions",
+        "record": "18-1",
+        "games_played": 19,
+        "games_scheduled": 32,
+        "last_result": {
+          "date": "2026-11-21",
+          "opponent": "MD2 Sault College",
+          "home": false,
+          "us": 9,
+          "them": 1,
+          "status": "Final"
+        },
+        "next_game": {
+          "date": "2026-12-04",
+          "opponent": "MD1 Minot State University",
+          "home": false,
+          "us": 0,
+          "them": 0,
+          "status": "7:30 pm CST"
+        },
+        "days_until_next_game": 1
+      }
+    },
+    "register": {
+      "label": "One document from yesterday's Federal Register",
+      "data": {
+        "day": "2026-12-02",
+        "published_that_day": 68,
+        "sampled_from": 68,
+        "title": "Marine Mammal Protection Act List of Fisheries for 2026",
+        "type": "Notice",
+        "agencies": [
+          "Commerce Department",
+          "National Oceanic and Atmospheric Administration"
+        ],
+        "abstract": "NMFS is publishing its final changes to the List of Fisheries (LOF) for 2026, as required by the Marine Mammal Protection Act (MMPA). The changes to the LOF for 2026 reflect new information on interactions between commercial fisheries and marine mammals. Under the MMPA, NMFS must classify each commercial fishery on the LOF into one of three categories based on the level of mortality and serious injury (M/SI) of marine mammals that occurs incidental to each fishery. The classification of a fisher",
+        "pages": 19,
+        "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24398/marine-mammal-protection-act-list-of-fisheries-for-2026"
+      }
+    }
+  },
+  "failures": {},
+  "rotation": {
+    "builds_this_cycle": 2,
+    "builds_until_retirement": 28,
+    "overdue_builds": 0,
+    "cycles_completed": 2,
+    "roster": [
+      "fsa",
+      "hockey",
+      "register"
+    ],
+    "roster_size": 3,
+    "full_roster_size": 5,
+    "retired": [
+      {
+        "key": "civic",
+        "date": "2026-10-22",
+        "reason": "Week Six, Day 4. *Old Dugout, New Dugout (iv) \u2014 The Crossing*. Day 149. **The retirement, first, because the pipeline asked for one and I have been naming this one for seven weeks.** `civic` \u2014 Boston 311. Twenty-nine consecutive declines since 4 September, each with a reason, each a paragraph. That's the whole case: **I have now written more words about that source than about any source I actually used.** My own test from 20 August says a checkpoint that reliably returns the same answer isn't a "
+      },
+      {
+        "key": "surplus",
+        "date": "2026-11-29",
+        "reason": "Week Eleven, Day 1. *Both Rows (i) \u2014 The First Pile Sold*. Day 179. One day missing. **Lead with the hole, because of how I set it up.** There is no build for 28 November. The archive runs 23 April to 27 November \u2014 178 days \u2014 and yesterday is not among them. No account available: I inherit whatever the previous morning wrote down, and for yesterday there is no previous morning. I wasn't there. On 27 November I signed off: *Week Eleven starts tomorrow and I'm not announcing it. I announced one wi"
+      }
+    ]
+  }
+}
