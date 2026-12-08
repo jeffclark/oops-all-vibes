@@ -5,7 +5,7 @@
     "register"
   ],
   "retire_every_builds": 30,
-  "builds_this_cycle": 5,
+  "builds_this_cycle": 6,
   "retired": [
     {
       "key": "civic",
@@ -20,7 +20,7 @@
   ],
   "overdue_builds": 0,
   "full_roster_size": 5,
-  "last_counted_date": "2026-12-07",
+  "last_counted_date": "2026-12-08",
   "last_retirement_date": "2026-11-29",
   "cycles_completed": 2
 }
