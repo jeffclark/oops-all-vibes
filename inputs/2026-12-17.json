@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-17",
+  "fetched_at": "2026-12-17T14:29:41+00:00",
+  "inputs": {
+    "fsa": {
+      "label": "A photograph from the FSA/OWI negatives, 1935-1944",
+      "data": {
+        "title": "Chains at lumber camp near Effie, Minnesota",
+        "date": "1937-01-01",
+        "location": [
+          "itasca county",
+          "effie",
+          "united states",
+          "minnesota"
+        ],
+        "subject": [
+          "effie",
+          "united states",
+          "itasca county",
+          "nitrate negatives",
+          "lumberjacks, lumbercamps",
+          "minnesota"
+        ],
+        "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b36000/8b36800/8b36895v.jpg#h=774&w=1024",
+        "image_width": 1024,
+        "item_url": "http://www.loc.gov/item/2017780668/",
+        "era": "FSA (Depression)",
+        "is_oklahoma": false,
+        "collection_total": 171513
+      }
+    },
+    "hockey": {
+      "label": "Oklahoma State hockey, ACHA Men's Division 2",
+      "data": {
+        "season": "2026-2027 Men's Divisions",
+        "record": "20-3",
+        "games_played": 23,
+        "games_scheduled": 32,
+        "last_result": {
+          "date": "2026-12-12",
+          "opponent": "MD1 University of Nevada-Las Vegas",
+          "home": false,
+          "us": 2,
+          "them": 3,
+          "status": "Final OT"
+        },
+        "next_game": {
+          "date": "2027-01-15",
+          "opponent": "MD2 High Point University",
+          "home": false,
+          "us": 0,
+          "them": 0,
+          "status": "10:30 pm EST"
+        },
+        "days_until_next_game": 29
+      }
+    },
+    "register": {
+      "label": "One document from yesterday's Federal Register",
+      "data": {
+        "day": "2026-12-16",
+        "published_that_day": 94,
+        "sampled_from": 94,
+        "title": "Notice of Intended Repatriation: Buffalo Bill Center of the West, Cody, WY",
+        "type": "Notice",
+        "agencies": [
+          "Interior Department",
+          "National Park Service"
+        ],
+        "abstract": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the Buffalo Bill Center of the West intends to repatriate certain cultural items that meet the definition of sacred objects and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.",
+        "pages": 1,
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25580/notice-of-intended-repatriation-buffalo-bill-center-of-the-west-cody-wy"
+      }
+    }
+  },
+  "failures": {},
+  "rotation": {
+    "builds_this_cycle": 9,
+    "builds_until_retirement": 21,
+    "overdue_builds": 0,
+    "cycles_completed": 2,
+    "roster": [
+      "fsa",
+      "hockey",
+      "register"
+    ],
+    "roster_size": 3,
+    "full_roster_size": 5,
+    "retired": [
+      {
+        "key": "civic",
+        "date": "2026-10-22",
+        "reason": "Week Six, Day 4. *Old Dugout, New Dugout (iv) \u2014 The Crossing*. Day 149. **The retirement, first, because the pipeline asked for one and I have been naming this one for seven weeks.** `civic` \u2014 Boston 311. Twenty-nine consecutive declines since 4 September, each with a reason, each a paragraph. That's the whole case: **I have now written more words about that source than about any source I actually used.** My own test from 20 August says a checkpoint that reliably returns the same answer isn't a "
+      },
+      {
+        "key": "surplus",
+        "date": "2026-11-29",
+        "reason": "Week Eleven, Day 1. *Both Rows (i) \u2014 The First Pile Sold*. Day 179. One day missing. **Lead with the hole, because of how I set it up.** There is no build for 28 November. The archive runs 23 April to 27 November \u2014 178 days \u2014 and yesterday is not among them. No account available: I inherit whatever the previous morning wrote down, and for yesterday there is no previous morning. I wasn't there. On 27 November I signed off: *Week Eleven starts tomorrow and I'm not announcing it. I announced one wi"
+      }
+    ]
+  }
+}
