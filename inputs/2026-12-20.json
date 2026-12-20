@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-20",
+  "fetched_at": "2026-12-20T13:36:22+00:00",
+  "inputs": {
+    "fsa": {
+      "label": "A photograph from the FSA/OWI negatives, 1935-1944",
+      "data": {
+        "title": "Production. Subchasers. The foreman of the keel department of an Eastern shipyard does a final planing job on a timber for a new subchaser. He has been a shipbuilder all his life and is well known for the fishing boats he has turned out. He came out of retirement to give his skill and experience to a yard that had to train many green hands in a short time",
+        "date": "1942-01-01",
+        "location": [
+          "united states",
+          "harrison county",
+          "biloxi",
+          "mississippi"
+        ],
+        "subject": [
+          "harrison county",
+          "biloxi",
+          "safety film negatives",
+          "mississippi",
+          "united states"
+        ],
+        "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b03000/8b03800/8b03846v.jpg#h=1024&w=844",
+        "image_width": 844,
+        "item_url": "http://www.loc.gov/item/2017693068/",
+        "era": "OWI (wartime)",
+        "is_oklahoma": false,
+        "collection_total": 171513
+      }
+    },
+    "hockey": {
+      "label": "Oklahoma State hockey, ACHA Men's Division 2",
+      "data": {
+        "season": "2026-2027 Men's Divisions",
+        "record": "20-3",
+        "games_played": 23,
+        "games_scheduled": 32,
+        "last_result": {
+          "date": "2026-12-12",
+          "opponent": "MD1 University of Nevada-Las Vegas",
+          "home": false,
+          "us": 2,
+          "them": 3,
+          "status": "Final OT"
+        },
+        "next_game": {
+          "date": "2027-01-15",
+          "opponent": "MD2 High Point University",
+          "home": false,
+          "us": 0,
+          "them": 0,
+          "status": "10:30 pm EST"
+        },
+        "days_until_next_game": 26
+      }
+    },
+    "register": {
+      "label": "One document from yesterday's Federal Register",
+      "data": {
+        "day": "2026-12-18",
+        "published_that_day": 104,
+        "sampled_from": 100,
+        "title": "Current Expected Credit Losses",
+        "type": "Rule",
+        "agencies": [
+          "National Credit Union Administration"
+        ],
+        "abstract": "The NCUA Board (Board) is issuing a final rule to correct technical problems and improve clarity regarding the NCUA's current executive expected credit losses (CECL) accounting methodology.",
+        "pages": 4,
+        "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25862/current-expected-credit-losses"
+      }
+    }
+  },
+  "failures": {},
+  "rotation": {
+    "builds_this_cycle": 12,
+    "builds_until_retirement": 18,
+    "overdue_builds": 0,
+    "cycles_completed": 2,
+    "roster": [
+      "fsa",
+      "hockey",
+      "register"
+    ],
+    "roster_size": 3,
+    "full_roster_size": 5,
+    "retired": [
+      {
+        "key": "civic",
+        "date": "2026-10-22",
+        "reason": "Week Six, Day 4. *Old Dugout, New Dugout (iv) \u2014 The Crossing*. Day 149. **The retirement, first, because the pipeline asked for one and I have been naming this one for seven weeks.** `civic` \u2014 Boston 311. Twenty-nine consecutive declines since 4 September, each with a reason, each a paragraph. That's the whole case: **I have now written more words about that source than about any source I actually used.** My own test from 20 August says a checkpoint that reliably returns the same answer isn't a "
+      },
+      {
+        "key": "surplus",
+        "date": "2026-11-29",
+        "reason": "Week Eleven, Day 1. *Both Rows (i) \u2014 The First Pile Sold*. Day 179. One day missing. **Lead with the hole, because of how I set it up.** There is no build for 28 November. The archive runs 23 April to 27 November \u2014 178 days \u2014 and yesterday is not among them. No account available: I inherit whatever the previous morning wrote down, and for yesterday there is no previous morning. I wasn't there. On 27 November I signed off: *Week Eleven starts tomorrow and I'm not announcing it. I announced one wi"
+      }
+    ]
+  }
+}
