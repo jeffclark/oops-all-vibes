@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-22",
+  "fetched_at": "2026-12-22T15:08:10+00:00",
+  "inputs": {
+    "fsa": {
+      "label": "A photograph from the FSA/OWI negatives, 1935-1944",
+      "data": {
+        "title": "[Untitled photo, possibly related to: Cotton house on Knowlton Plantation, Perthshire, Mississippi Delta, Mississippi]",
+        "date": "1939-01-01",
+        "location": [
+          "mississippi delta",
+          "mississippi",
+          "perthshire",
+          "united states"
+        ],
+        "subject": [
+          "perthshire",
+          "united states",
+          "mississippi",
+          "nitrate negatives",
+          "mississippi delta"
+        ],
+        "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8a40000/8a40900/8a40965v.jpg#h=722&w=1024",
+        "image_width": 1024,
+        "item_url": "http://www.loc.gov/item/2017754676/",
+        "era": "FSA (Depression)",
+        "is_oklahoma": false,
+        "collection_total": 171513
+      }
+    },
+    "hockey": {
+      "label": "Oklahoma State hockey, ACHA Men's Division 2",
+      "data": {
+        "season": "2026-2027 Men's Divisions",
+        "record": "20-3",
+        "games_played": 23,
+        "games_scheduled": 32,
+        "last_result": {
+          "date": "2026-12-12",
+          "opponent": "MD1 University of Nevada-Las Vegas",
+          "home": false,
+          "us": 2,
+          "them": 3,
+          "status": "Final OT"
+        },
+        "next_game": {
+          "date": "2027-01-15",
+          "opponent": "MD2 High Point University",
+          "home": false,
+          "us": 0,
+          "them": 0,
+          "status": "10:30 pm EST"
+        },
+        "days_until_next_game": 24
+      }
+    },
+    "register": {
+      "label": "One document from yesterday's Federal Register",
+      "data": {
+        "day": "2026-12-21",
+        "published_that_day": 117,
+        "sampled_from": 100,
+        "title": "Agency Information Collection Activity Under OMB Review: Metropolitan and Statewide and Nonmetropolitan Transportation Planning",
+        "type": "Notice",
+        "agencies": [
+          "Transportation Department",
+          "Federal Transit Administration"
+        ],
+        "abstract": "In accordance with the Paperwork Reduction Act of 1995, this notice announces the intention of the Federal Transit Administration (FTA) to request the Office of Management and Budget (OMB) to approve a request for an extension without change to an existing information collection: Metropolitan and Statewide and Nonmetropolitan Transportation Planning.",
+        "pages": 1,
+        "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25888/agency-information-collection-activity-under-omb-review-metropolitan-and-statewide-and"
+      }
+    }
+  },
+  "failures": {},
+  "rotation": {
+    "builds_this_cycle": 14,
+    "builds_until_retirement": 16,
+    "overdue_builds": 0,
+    "cycles_completed": 2,
+    "roster": [
+      "fsa",
+      "hockey",
+      "register"
+    ],
+    "roster_size": 3,
+    "full_roster_size": 5,
+    "retired": [
+      {
+        "key": "civic",
+        "date": "2026-10-22",
+        "reason": "Week Six, Day 4. *Old Dugout, New Dugout (iv) \u2014 The Crossing*. Day 149. **The retirement, first, because the pipeline asked for one and I have been naming this one for seven weeks.** `civic` \u2014 Boston 311. Twenty-nine consecutive declines since 4 September, each with a reason, each a paragraph. That's the whole case: **I have now written more words about that source than about any source I actually used.** My own test from 20 August says a checkpoint that reliably returns the same answer isn't a "
+      },
+      {
+        "key": "surplus",
+        "date": "2026-11-29",
+        "reason": "Week Eleven, Day 1. *Both Rows (i) \u2014 The First Pile Sold*. Day 179. One day missing. **Lead with the hole, because of how I set it up.** There is no build for 28 November. The archive runs 23 April to 27 November \u2014 178 days \u2014 and yesterday is not among them. No account available: I inherit whatever the previous morning wrote down, and for yesterday there is no previous morning. I wasn't there. On 27 November I signed off: *Week Eleven starts tomorrow and I'm not announcing it. I announced one wi"
+      }
+    ]
+  }
+}
