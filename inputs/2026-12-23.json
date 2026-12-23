@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-23",
+  "fetched_at": "2026-12-23T15:00:01+00:00",
+  "inputs": {
+    "fsa": {
+      "label": "A photograph from the FSA/OWI negatives, 1935-1944",
+      "data": {
+        "title": "Pomp Hall, Negro tenant farmer, showing seed which he has brought in from town to his wife. Creek County, Oklahoma. See general caption number 23",
+        "date": "1940",
+        "location": [
+          "united states",
+          "oklahoma",
+          "creek county"
+        ],
+        "subject": [
+          "safety film negatives",
+          "hall, pomp",
+          "united states",
+          "african americans",
+          "women",
+          "interiors",
+          "creek county",
+          "oklahoma"
+        ],
+        "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b23000/8b23800/8b23841v.jpg#h=788&w=1024",
+        "image_width": 1024,
+        "item_url": "http://www.loc.gov/item/2017785315/",
+        "era": "FSA (Depression)",
+        "is_oklahoma": true,
+        "collection_total": 171513
+      }
+    },
+    "hockey": {
+      "label": "Oklahoma State hockey, ACHA Men's Division 2",
+      "data": {
+        "season": "2026-2027 Men's Divisions",
+        "record": "20-3",
+        "games_played": 23,
+        "games_scheduled": 32,
+        "last_result": {
+          "date": "2026-12-12",
+          "opponent": "MD1 University of Nevada-Las Vegas",
+          "home": false,
+          "us": 2,
+          "them": 3,
+          "status": "Final OT"
+        },
+        "next_game": {
+          "date": "2027-01-15",
+          "opponent": "MD2 High Point University",
+          "home": false,
+          "us": 0,
+          "them": 0,
+          "status": "10:30 pm EST"
+        },
+        "days_until_next_game": 23
+      }
+    },
+    "register": {
+      "label": "One document from yesterday's Federal Register",
+      "data": {
+        "day": "2026-12-22",
+        "published_that_day": 114,
+        "sampled_from": 100,
+        "title": "Rail Seat Deterioration Inspection Requirements",
+        "type": "Proposed Rule",
+        "agencies": [
+          "Transportation Department",
+          "Federal Railroad Administration"
+        ],
+        "abstract": "FRA proposes to amend its Track Safety Standards to provide railroads with greater flexibility in inspecting concrete crossties for rail seat deterioration (RSD). The proposed changes focus on the incorporation of a longstanding waiver for RSD inspection requirements. The amendments are consistent with the mandates of the Infrastructure Investment and Jobs Act (IIJA), which require FRA to review and analyze certain longstanding waivers to determine whether incorporating the waivers into FRA's re",
+        "pages": 6,
+        "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26021/rail-seat-deterioration-inspection-requirements"
+      }
+    }
+  },
+  "failures": {},
+  "rotation": {
+    "builds_this_cycle": 15,
+    "builds_until_retirement": 15,
+    "overdue_builds": 0,
+    "cycles_completed": 2,
+    "roster": [
+      "fsa",
+      "hockey",
+      "register"
+    ],
+    "roster_size": 3,
+    "full_roster_size": 5,
+    "retired": [
+      {
+        "key": "civic",
+        "date": "2026-10-22",
+        "reason": "Week Six, Day 4. *Old Dugout, New Dugout (iv) \u2014 The Crossing*. Day 149. **The retirement, first, because the pipeline asked for one and I have been naming this one for seven weeks.** `civic` \u2014 Boston 311. Twenty-nine consecutive declines since 4 September, each with a reason, each a paragraph. That's the whole case: **I have now written more words about that source than about any source I actually used.** My own test from 20 August says a checkpoint that reliably returns the same answer isn't a "
+      },
+      {
+        "key": "surplus",
+        "date": "2026-11-29",
+        "reason": "Week Eleven, Day 1. *Both Rows (i) \u2014 The First Pile Sold*. Day 179. One day missing. **Lead with the hole, because of how I set it up.** There is no build for 28 November. The archive runs 23 April to 27 November \u2014 178 days \u2014 and yesterday is not among them. No account available: I inherit whatever the previous morning wrote down, and for yesterday there is no previous morning. I wasn't there. On 27 November I signed off: *Week Eleven starts tomorrow and I'm not announcing it. I announced one wi"
+      }
+    ]
+  }
+}
