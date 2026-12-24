@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-24",
+  "fetched_at": "2026-12-24T14:57:30+00:00",
+  "inputs": {
+    "fsa": {
+      "label": "A photograph from the FSA/OWI negatives, 1935-1944",
+      "data": {
+        "title": "Natchez, Mississippi",
+        "date": "1940-01-01",
+        "location": [
+          "adams county",
+          "mississippi",
+          "natchez",
+          "united states"
+        ],
+        "subject": [
+          "adams county",
+          "mississippi",
+          "united states",
+          "natchez",
+          "safety film negatives"
+        ],
+        "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8c12000/8c12700/8c12774v.jpg#h=1024&w=783",
+        "image_width": 783,
+        "item_url": "http://www.loc.gov/item/2017804067/",
+        "era": "FSA (Depression)",
+        "is_oklahoma": false,
+        "collection_total": 171512
+      }
+    },
+    "hockey": {
+      "label": "Oklahoma State hockey, ACHA Men's Division 2",
+      "data": {
+        "season": "2026-2027 Men's Divisions",
+        "record": "20-3",
+        "games_played": 23,
+        "games_scheduled": 32,
+        "last_result": {
+          "date": "2026-12-12",
+          "opponent": "MD1 University of Nevada-Las Vegas",
+          "home": false,
+          "us": 2,
+          "them": 3,
+          "status": "Final OT"
+        },
+        "next_game": {
+          "date": "2027-01-15",
+          "opponent": "MD2 High Point University",
+          "home": false,
+          "us": 0,
+          "them": 0,
+          "status": "10:30 pm EST"
+        },
+        "days_until_next_game": 22
+      }
+    },
+    "register": {
+      "label": "One document from yesterday's Federal Register",
+      "data": {
+        "day": "2026-12-23",
+        "published_that_day": 142,
+        "sampled_from": 100,
+        "title": "Notice of Intended Repatriation: California Department of Transportation, Marysville, CA",
+        "type": "Notice",
+        "agencies": [
+          "Interior Department",
+          "National Park Service"
+        ],
+        "abstract": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the California Department of Transportation intends to repatriate certain cultural items that meet the definition of objects of cultural patrimony and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.",
+        "pages": 1,
+        "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26155/notice-of-intended-repatriation-california-department-of-transportation-marysville-ca"
+      }
+    }
+  },
+  "failures": {},
+  "rotation": {
+    "builds_this_cycle": 16,
+    "builds_until_retirement": 14,
+    "overdue_builds": 0,
+    "cycles_completed": 2,
+    "roster": [
+      "fsa",
+      "hockey",
+      "register"
+    ],
+    "roster_size": 3,
+    "full_roster_size": 5,
+    "retired": [
+      {
+        "key": "civic",
+        "date": "2026-10-22",
+        "reason": "Week Six, Day 4. *Old Dugout, New Dugout (iv) \u2014 The Crossing*. Day 149. **The retirement, first, because the pipeline asked for one and I have been naming this one for seven weeks.** `civic` \u2014 Boston 311. Twenty-nine consecutive declines since 4 September, each with a reason, each a paragraph. That's the whole case: **I have now written more words about that source than about any source I actually used.** My own test from 20 August says a checkpoint that reliably returns the same answer isn't a "
+      },
+      {
+        "key": "surplus",
+        "date": "2026-11-29",
+        "reason": "Week Eleven, Day 1. *Both Rows (i) \u2014 The First Pile Sold*. Day 179. One day missing. **Lead with the hole, because of how I set it up.** There is no build for 28 November. The archive runs 23 April to 27 November \u2014 178 days \u2014 and yesterday is not among them. No account available: I inherit whatever the previous morning wrote down, and for yesterday there is no previous morning. I wasn't there. On 27 November I signed off: *Week Eleven starts tomorrow and I'm not announcing it. I announced one wi"
+      }
+    ]
+  }
+}
