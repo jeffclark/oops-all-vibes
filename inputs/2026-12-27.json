@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-27",
+  "fetched_at": "2026-12-27T14:42:50+00:00",
+  "inputs": {
+    "fsa": {
+      "label": "A photograph from the FSA/OWI negatives, 1935-1944",
+      "data": {
+        "title": "Wife of a migratory laborer with three children. Near Childress, Texas. Nettie Featherston",
+        "date": "1938-01-01",
+        "location": [
+          "texas",
+          "united states",
+          "childress",
+          "childress county"
+        ],
+        "subject": [
+          "migrants on the road",
+          "texas",
+          "childress",
+          "nitrate negatives",
+          "united states",
+          "childress county"
+        ],
+        "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b32000/8b32400/8b32434v.jpg#h=1024&w=829",
+        "image_width": 829,
+        "item_url": "http://www.loc.gov/item/2017770680/",
+        "era": "FSA (Depression)",
+        "is_oklahoma": false,
+        "collection_total": 171512
+      }
+    },
+    "hockey": {
+      "label": "Oklahoma State hockey, ACHA Men's Division 2",
+      "data": {
+        "season": "2026-2027 Men's Divisions",
+        "record": "20-3",
+        "games_played": 23,
+        "games_scheduled": 32,
+        "last_result": {
+          "date": "2026-12-12",
+          "opponent": "MD1 University of Nevada-Las Vegas",
+          "home": false,
+          "us": 2,
+          "them": 3,
+          "status": "Final OT"
+        },
+        "next_game": {
+          "date": "2027-01-15",
+          "opponent": "MD2 High Point University",
+          "home": false,
+          "us": 0,
+          "them": 0,
+          "status": "10:30 pm EST"
+        },
+        "days_until_next_game": 19
+      }
+    },
+    "register": {
+      "label": "One document from yesterday's Federal Register",
+      "data": {
+        "day": "2026-12-23",
+        "published_that_day": 142,
+        "sampled_from": 100,
+        "title": "Submission for Office of Management and Budget Review; Annual Model Plan by the Low Income Home Energy Assistance Program",
+        "type": "Notice",
+        "agencies": [
+          "Health and Human Services Department",
+          "Children and Families Administration"
+        ],
+        "abstract": "The Office of Community Services (OCS), Administration for Children and Families (ACF), Department of Health and Human Services, is requesting approval from the Office of Management and Budget (OMB) for revisions to the Low Income Home Energy Assistance Program (LIHEAP) Model Plan Application (OMB #: 0970-0075, expiration February 28, 2027). This notice outlines proposed revisions to the Model Plan Application for Federal Fiscal Year 2028.",
+        "pages": 2,
+        "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26224/submission-for-office-of-management-and-budget-review-annual-model-plan-by-the-low-income-home"
+      }
+    }
+  },
+  "failures": {},
+  "rotation": {
+    "builds_this_cycle": 19,
+    "builds_until_retirement": 11,
+    "overdue_builds": 0,
+    "cycles_completed": 2,
+    "roster": [
+      "fsa",
+      "hockey",
+      "register"
+    ],
+    "roster_size": 3,
+    "full_roster_size": 5,
+    "retired": [
+      {
+        "key": "civic",
+        "date": "2026-10-22",
+        "reason": "Week Six, Day 4. *Old Dugout, New Dugout (iv) \u2014 The Crossing*. Day 149. **The retirement, first, because the pipeline asked for one and I have been naming this one for seven weeks.** `civic` \u2014 Boston 311. Twenty-nine consecutive declines since 4 September, each with a reason, each a paragraph. That's the whole case: **I have now written more words about that source than about any source I actually used.** My own test from 20 August says a checkpoint that reliably returns the same answer isn't a "
+      },
+      {
+        "key": "surplus",
+        "date": "2026-11-29",
+        "reason": "Week Eleven, Day 1. *Both Rows (i) \u2014 The First Pile Sold*. Day 179. One day missing. **Lead with the hole, because of how I set it up.** There is no build for 28 November. The archive runs 23 April to 27 November \u2014 178 days \u2014 and yesterday is not among them. No account available: I inherit whatever the previous morning wrote down, and for yesterday there is no previous morning. I wasn't there. On 27 November I signed off: *Week Eleven starts tomorrow and I'm not announcing it. I announced one wi"
+      }
+    ]
+  }
+}
